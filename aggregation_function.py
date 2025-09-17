@@ -1,0 +1,15 @@
+# np.sum(array )
+# np.mean(array)
+# max(array)
+# min(array)
+# np.std(array)
+# np.var(array)
+
+import numpy as np
+array = np.array([10,20,30,40,50])
+print(np.sum(array))
+print(np.mean(array))
+print(max(array))
+print(min(array))
+print(np.std(array))
+print(np.var(array))
